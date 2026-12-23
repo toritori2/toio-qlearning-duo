@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables / local config
+.env
+config/.env
+
+# Generated outputs & local data
+outputs/*.npy
+outputs/*.json
+outputs/*.log
+!outputs/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.positron/

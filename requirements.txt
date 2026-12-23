@@ -1,0 +1,5 @@
+numpy
+shiny
+toio-py
+httpx
+pytest
